@@ -1,2 +1,0 @@
-# ImageRedactorLesson
-Процессор изображений
